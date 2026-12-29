@@ -1,0 +1,125 @@
+{
+ "categories": [
+  {
+   "id": 1,
+   "nom_fr": "Alimentation et céréales",
+   "nom_ha": "Abinci da hatsi",
+   "icone": "cereales",
+   "ordre": 1
+  },
+  {
+   "id": 2,
+   "nom_fr": "Tissus et vêtements",
+   "nom_ha": "Yadi da tufafi",
+   "icone": "tissu",
+   "ordre": 2
+  },
+  {
+   "id": 3,
+   "nom_fr": "Chaussures et maroquinerie",
+   "nom_ha": "Takalma da kayan fata",
+   "icone": "sandales",
+   "ordre": 3
+  },
+  {
+   "id": 4,
+   "nom_fr": "Téléphones et électronique",
+   "nom_ha": "Wayoyi da kayan lantarki",
+   "icone": "telephone",
+   "ordre": 4
+  },
+  {
+   "id": 5,
+   "nom_fr": "Cosmétiques",
+   "nom_ha": "Kayan kwalliya",
+   "icone": "creme",
+   "ordre": 5
+  },
+  {
+   "id": 6,
+   "nom_fr": "Maison et ustensiles",
+   "nom_ha": "Kayan gida",
+   "icone": "marmite",
+   "ordre": 6
+  },
+  {
+   "id": 7,
+   "nom_fr": "Artisanat",
+   "nom_ha": "Sana'ar hannu",
+   "icone": "poterie",
+   "ordre": 7
+  },
+  {
+   "id": 8,
+   "nom_fr": "Quincaillerie",
+   "nom_ha": "Kayan ƙarfe da gini",
+   "icone": "marteau",
+   "ordre": 8
+  },
+  {
+   "id": 9,
+   "nom_fr": "Pièces auto et moto",
+   "nom_ha": "Kayan mota da babur",
+   "icone": "pneu",
+   "ordre": 9
+  },
+  {
+   "id": 10,
+   "nom_fr": "Bétail et produits agricoles",
+   "nom_ha": "Dabbobi da kayan noma",
+   "icone": "chevre",
+   "ordre": 10
+  },
+  {
+   "id": 11,
+   "nom_fr": "Services",
+   "nom_ha": "Ayyuka",
+   "icone": "services",
+   "ordre": 11
+  }
+ ],
+ "zones": [
+  {
+   "id": 1,
+   "nom_fr": "Entrée principale",
+   "nom_ha": "Babbar ƙofa",
+   "ordre": 1
+  },
+  {
+   "id": 2,
+   "nom_fr": "Coin des céréales",
+   "nom_ha": "Wurin hatsi",
+   "ordre": 2
+  },
+  {
+   "id": 3,
+   "nom_fr": "Coin des tissus",
+   "nom_ha": "Wurin yadi",
+   "ordre": 3
+  },
+  {
+   "id": 4,
+   "nom_fr": "Coin des téléphones",
+   "nom_ha": "Wurin wayoyi",
+   "ordre": 4
+  },
+  {
+   "id": 5,
+   "nom_fr": "Coin des artisans",
+   "nom_ha": "Wurin masu sana'a",
+   "ordre": 5
+  },
+  {
+   "id": 6,
+   "nom_fr": "Coin de la quincaillerie",
+   "nom_ha": "Wurin kayan ƙarfe",
+   "ordre": 6
+  },
+  {
+   "id": 7,
+   "nom_fr": "Coin du bétail",
+   "nom_ha": "Wurin dabbobi",
+   "ordre": 7
+  }
+ ]
+}
